@@ -27,10 +27,6 @@
 10.124.0.215 Australia/Sydney
 10.124.0.141 Australia/Sydney
 10.124.0.211 Australia/Sydney
-10.124.2.70 Australia/Sydney
-10.124.2.71 Australia/Sydney
-10.124.2.72 Australia/Sydney
-10.124.2.73 Australia/Sydney
 10.124.2.42 Europe/Brussels
 10.124.2.43 Europe/Brussels
 10.124.2.44 Europe/Brussels
@@ -41,8 +37,6 @@
 10.124.0.12 America/Fortaleza
 10.124.2.31 America/Sao_Paulo
 10.124.2.32 America/Sao_Paulo
-10.124.1.212 America/Sao_Paulo
-10.124.2.2 America/Sao_Paulo
 10.124.0.231 America/Toronto
 10.124.0.232 America/Toronto
 10.124.0.233 America/Toronto
@@ -90,8 +84,6 @@
 10.124.1.21 America/Santiago
 10.124.0.216 America/Bogota
 10.124.0.217 America/Bogota
-10.124.1.83 Asia/Nicosia
-10.124.1.84 Asia/Nicosia
 10.124.0.77 Europe/Prague
 10.124.0.48 Europe/Prague
 10.124.2.57 Europe/Prague
@@ -128,8 +120,6 @@
 10.124.1.249 Europe/Tallinn
 10.124.2.6 Europe/Tallinn
 10.124.2.7 Europe/Tallinn
-10.124.0.252 Europe/Madrid
-10.124.0.253 Europe/Madrid
 10.124.0.33 Europe/Madrid
 10.124.0.73 Europe/Madrid
 10.124.0.123 Europe/Madrid
@@ -138,8 +128,6 @@
 10.124.2.8 Europe/Madrid
 10.124.1.12 Europe/Madrid
 10.124.1.13 Europe/Madrid
-10.124.1.2 Europe/Madrid
-10.124.1.3 Europe/Madrid
 10.124.0.21 Europe/Helsinki
 10.124.0.111 Europe/Helsinki
 10.124.0.112 Europe/Helsinki
@@ -150,8 +138,6 @@
 10.124.0.155 Europe/Helsinki
 10.124.0.194 Europe/Helsinki
 10.124.0.210 Europe/Helsinki
-10.124.1.63 Europe/Paris
-10.124.1.64 Europe/Paris
 10.124.0.45 Europe/Paris
 10.124.1.183 Europe/Paris
 10.124.0.116 Europe/Paris
@@ -163,8 +149,6 @@
 10.124.1.11 Europe/Paris
 10.124.1.78 Europe/Paris
 10.124.1.79 Europe/Paris
-10.124.0.246 Europe/London
-10.124.0.247 Europe/London
 10.124.0.59 Europe/London
 10.124.0.60 Europe/London
 10.124.1.16 Europe/London
@@ -237,7 +221,6 @@
 10.124.0.244 Europe/Amsterdam
 10.124.0.245 Europe/Amsterdam
 10.124.1.121 Europe/Amsterdam
-10.124.1.48 Europe/Amsterdam
 10.124.0.6 Europe/Oslo
 10.124.0.108 Europe/Oslo
 10.124.0.109 Europe/Oslo
@@ -262,7 +245,6 @@
 10.124.2.46 Europe/Warsaw
 10.124.0.198 Europe/Lisbon
 10.124.0.199 Europe/Lisbon
-10.124.1.75 Europe/Lisbon
 10.124.1.25 Europe/Bucharest
 10.124.1.27 Europe/Bucharest
 10.124.2.9 Europe/Bucharest
@@ -307,8 +289,6 @@
 10.124.1.51 Asia/Singapore
 10.124.1.52 Asia/Singapore
 10.124.1.54 Asia/Singapore
-10.124.0.248 Europe/Ljubljana
-10.124.0.249 Europe/Ljubljana
 10.124.2.3 Europe/Bratislava
 10.124.2.4 Europe/Bratislava
 10.124.1.4 Asia/Bangkok
@@ -327,7 +307,6 @@
 10.124.1.135 America/New_York
 10.124.1.136 America/New_York
 10.124.1.137 America/New_York
-10.124.0.85 America/New_York
 10.124.0.127 America/Chicago
 10.124.0.197 America/Chicago
 10.124.0.80 America/Chicago
@@ -358,9 +337,6 @@
 10.124.1.226 America/Chicago
 10.124.1.225 America/Chicago
 10.124.1.224 America/Chicago
-10.124.1.171 America/Chicago
-10.124.1.173 Asia/Kolkata
-10.124.1.174 Asia/Kolkata
 10.124.2.88 America/Chicago
 10.124.2.89 America/Chicago
 10.124.2.101 America/Chicago
@@ -380,8 +356,6 @@
 10.124.1.36 America/Denver
 10.124.1.37 America/Denver
 10.124.1.38 America/Denver
-10.124.0.16 America/Detroit
-10.124.0.23 America/Detroit
 10.124.1.205 America/Chicago
 10.124.1.193 America/Chicago
 10.124.1.194 America/Chicago
@@ -410,10 +384,6 @@
 10.124.0.209 America/Chicago
 10.124.1.128 America/Chicago
 10.124.1.129 America/Chicago
-10.124.1.175 America/Los_Angeles
-10.124.1.181 America/Los_Angeles
-10.124.1.176 America/Los_Angeles
-10.124.1.182 America/Los_Angeles
 10.124.1.204 America/New_York
 10.124.1.200 America/New_York
 10.124.1.199 America/New_York
@@ -468,9 +438,6 @@
 10.124.2.22 America/New_York
 10.124.2.23 America/New_York
 10.124.2.24 America/New_York
-10.124.1.167 America/New_York
-10.124.1.169 America/New_York
-10.124.1.170 America/New_York
 10.124.2.80 America/New_York
 10.124.2.81 America/New_York
 10.124.2.82 America/New_York
@@ -497,8 +464,6 @@
 10.124.1.105 America/Los_Angeles
 10.124.1.106 America/Los_Angeles
 10.124.1.107 America/Los_Angeles
-10.124.1.14 Europe/Dublin
-10.124.1.15 Africa/Cairo
 10.124.0.107 America/Los_Angeles
 10.124.0.160 America/Los_Angeles
 10.124.0.161 America/Los_Angeles
@@ -522,8 +487,6 @@
 10.124.1.145 America/Denver
 10.124.0.250 America/Chicago
 10.124.0.251 America/Chicago
-10.124.0.29 America/New_York
-10.124.0.169 America/New_York
 10.124.1.108 America/New_York
 10.124.1.109 America/New_York
 10.124.2.59 Africa/Johannesburg

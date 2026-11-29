@@ -1,5 +1,5 @@
-Date: 2026-11-29 07-56-46 UTC
-Total active proxies: 530
+Date: 2026-11-29 20-53-01 UTC
+Total active proxies: 493
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -30,10 +30,6 @@ Total active proxies: 530
  🇦🇺    Australia       Sydney              10.124.0.215  103.136.147.65   2a11:3:500::f101           10     3215      ❌     xtom           ✔️      au-syd-wg-102 
  🇦🇺    Australia       Sydney              10.124.0.141  103.136.147.129  2a11:3:500::f201           10     3141      ❌     xtom           ✔️      au-syd-wg-103 
  🇦🇺    Australia       Sydney              10.124.0.211  103.136.147.197  2a11:3:500::f301           10     3211      ❌     xtom           ✔️      au-syd-wg-104 
- 🇦🇺    Australia       Sydney              10.124.2.70   103.120.6.2      2a06:3040:18:210::f001     10     3578      ❌     HostRoyale     ✔️      au-syd-wg-301 
- 🇦🇺    Australia       Sydney              10.124.2.71   103.120.6.127    2a06:3040:18:210::f101     10     3579      ❌     HostRoyale     ✔️      au-syd-wg-302 
- 🇦🇺    Australia       Sydney              10.124.2.72   103.141.60.2     2a06:3040:18:210::f201     10     3580      ❌     HostRoyale     ✔️      au-syd-wg-303 
- 🇦🇺    Australia       Sydney              10.124.2.73   103.141.60.127   2a06:3040:18:210::f301     10     3581      ❌     HostRoyale     ✔️      au-syd-wg-304 
  🇧🇪    Belgium         Brussels            10.124.2.42   91.90.123.2      2001:ac8:27:88::a01f       10     3550      ❌     M247           ✔️      be-bru-wg-101 
  🇧🇪    Belgium         Brussels            10.124.2.43   194.110.115.34   2001:ac8:27:89::a02f       10     3551      ❌     M247           ✔️      be-bru-wg-102 
  🇧🇪    Belgium         Brussels            10.124.2.44   194.110.115.2    2001:ac8:27:92::a03f       10     3552      ❌     M247           ✔️      be-bru-wg-103 
@@ -44,8 +40,6 @@ Total active proxies: 530
  🇧🇷    Brazil          Fortaleza           10.124.0.12   98.98.12.182     2604:980:e007:100::f101    10     3012      ❌     Zenlayer       ✔️      br-for-wg-002 
  🇧🇷    Brazil          Sao Paulo           10.124.2.31   169.150.198.66   2a02:6ea0:d00e:1::a01f     10     3539      ❌     DataPacket     ✔️      br-sao-wg-201 
  🇧🇷    Brazil          Sao Paulo           10.124.2.32   169.150.198.79   2a02:6ea0:d00e:2::a02f     10     3540      ❌     DataPacket     ✔️      br-sao-wg-202 
- 🇧🇷    Brazil          Sao Paulo           10.124.1.212  103.139.178.3    2a06:3040:10:610::f001     10     3466      ❌     HostRoyale     ✔️      br-sao-wg-301 
- 🇧🇷    Brazil          Sao Paulo           10.124.2.2    103.139.178.63   2a06:3040:10:610::f101     10     3510      ❌     HostRoyale     ✔️      br-sao-wg-302 
  🇨🇦    Canada          Montreal            10.124.0.231  146.70.198.66    2a0d:5600:9:c::f001        10     3231      ❌     M247           ✔️      ca-mtr-wg-001 
  🇨🇦    Canada          Montreal            10.124.0.232  146.70.198.130   2a0d:5600:9:d::f001        10     3232      ❌     M247           ✔️      ca-mtr-wg-002 
  🇨🇦    Canada          Montreal            10.124.0.233  146.70.198.194   2a0d:5600:9:e::a02f        10     3233      ❌     M247           ✔️      ca-mtr-wg-003 
@@ -93,8 +87,6 @@ Total active proxies: 530
  🇨🇱    Chile           Santiago            10.124.1.21   149.88.104.15    2a02:6ea0:fc02:3::f101     10     3275      ❌     DataPacket     ✔️      cl-scl-wg-002 
  🇨🇴    Colombia        Bogota              10.124.0.216  154.47.16.34     2a02:6ea0:f101:1::f001     10     3216      ❌     DataPacket     ✔️      co-bog-wg-001 
  🇨🇴    Colombia        Bogota              10.124.0.217  154.47.16.47     2a02:6ea0:f101:2::f001     10     3217      ❌     DataPacket     ✔️      co-bog-wg-002 
- 🇨🇾    Cyprus          Nicosia             10.124.1.83   195.47.194.131   2a06:3040:f:601::f001      10     3337      ❌     HostRoyale     ✔️      cy-nic-wg-001 
- 🇨🇾    Cyprus          Nicosia             10.124.1.84   195.47.194.161   2a06:3040:f:601::f101      10     3338      ❌     HostRoyale     ✔️      cy-nic-wg-002 
  🇨🇿    Czech Republic  Prague              10.124.0.77   135.136.123.130  2001:ac8:33:e::f001        20     3077      ❌     M247           ✔️      cz-prg-wg-101 
  🇨🇿    Czech Republic  Prague              10.124.0.48   135.136.123.2    2001:ac8:33:d::f001        20     3048      ❌     M247           ✔️      cz-prg-wg-103 
  🇨🇿    Czech Republic  Prague              10.124.2.57   178.249.209.162  2a02:6ea0:c201:1::f001     10     3565      ❌     DataPacket     ✔️      cz-prg-wg-201 
@@ -131,8 +123,6 @@ Total active proxies: 530
  🇪🇪    Estonia         Tallinn             10.124.1.249  213.232.112.3    2a07:d883:704:1::f001      100    3503      ✔️     xtom           ✔️      ee-tll-wg-101 
  🇪🇪    Estonia         Tallinn             10.124.2.6    213.232.112.166  2a07:d883:704:2::f001      100    3514      ✔️     xtom           ✔️      ee-tll-wg-102 
  🇪🇪    Estonia         Tallinn             10.124.2.7    213.232.112.209  2a07:d883:704:3::f001      100    3515      ✔️     xtom           ✔️      ee-tll-wg-103 
- 🇪🇸    Spain           Barcelona           10.124.0.252  185.188.61.195   2a06:3040:2:210::f001      10     3252      ❌     HostRoyale     ✔️      es-bcn-wg-001 
- 🇪🇸    Spain           Barcelona           10.124.0.253  185.188.61.225   2a06:3040:2:210::f101      10     3253      ❌     HostRoyale     ✔️      es-bcn-wg-002 
  🇪🇸    Spain           Barcelona           10.124.0.33   146.70.22.130    2001:ac8:35:1::f001        20     3033      ❌     M247           ✔️      es-bcn-wg-101 
  🇪🇸    Spain           Barcelona           10.124.0.73   135.136.126.2    2001:ac8:17:20::f001       20     3073      ❌     M247           ✔️      es-bcn-wg-102 
  🇪🇸    Spain           Barcelona           10.124.0.123  135.136.126.130  2001:ac8:17:30::f001       20     3123      ❌     M247           ✔️      es-bcn-wg-103 
@@ -141,8 +131,6 @@ Total active proxies: 530
  🇪🇸    Spain           Madrid              10.124.2.8    146.70.74.98     2001:ac8:23:84::f001       20     3516      ❌     M247           ✔️      es-mad-wg-203 
  🇪🇸    Spain           Madrid              10.124.1.12   135.136.16.130   2001:ac8:23:85::f001       20     3266      ❌     M247           ✔️      es-mad-wg-204 
  🇪🇸    Spain           Madrid              10.124.1.13   135.136.4.130    2001:ac8:23:86::f001       20     3267      ❌     M247           ✔️      es-mad-wg-205 
- 🇪🇸    Spain           Valencia            10.124.1.2    193.19.207.195   2a06:3040:3:210::f001      10     3256      ❌     HostRoyale     ✔️      es-vlc-wg-001 
- 🇪🇸    Spain           Valencia            10.124.1.3    193.19.207.225   2a06:3040:3:210::f101      10     3257      ❌     HostRoyale     ✔️      es-vlc-wg-002 
  🇫🇮    Finland         Helsinki            10.124.0.21   185.204.1.203    2a0c:f040:0:2790::a01f     10     3021      ✔️     Creanova       ✔️      fi-hel-wg-001 
  🇫🇮    Finland         Helsinki            10.124.0.111  185.204.1.211    2a0c:f040:0:2790::a02f     10     3111      ✔️     Creanova       ✔️      fi-hel-wg-002 
  🇫🇮    Finland         Helsinki            10.124.0.112  185.204.1.219    2a0c:f040:0:2790::a03f     10     3112      ✔️     Creanova       ✔️      fi-hel-wg-003 
@@ -153,8 +141,6 @@ Total active proxies: 530
  🇫🇮    Finland         Helsinki            10.124.0.155  185.65.133.5     2a03:1b20:d:f011:1::f001   40     3155      ✔️     31173          ✔️      fi-hel-wg-201 
  🇫🇮    Finland         Helsinki            10.124.0.194  185.65.133.85    2a03:1b20:d:f011:2::f001   40     3194      ✔️     31173          ✔️      fi-hel-wg-202 
  🇫🇮    Finland         Helsinki            10.124.0.210  185.65.133.165   2a03:1b20:d:f011:3::f001   40     3210      ✔️     31173          ✔️      fi-hel-wg-203 
- 🇫🇷    France          Bordeaux            10.124.1.63   45.134.79.67     2a06:3040:4:610::f001      10     3317      ❌     HostRoyale     ✔️      fr-bod-wg-001 
- 🇫🇷    France          Bordeaux            10.124.1.64   45.134.79.97     2a06:3040:4:610::f101      10     3318      ❌     HostRoyale     ✔️      fr-bod-wg-002 
  🇫🇷    France          Marseille           10.124.0.45   138.199.15.162   2a02:6ea0:dc05::a15f       10     3045      ❌     DataPacket     ✔️      fr-mrs-wg-001 
  🇫🇷    France          Marseille           10.124.1.183  138.199.15.146   2a02:6ea0:dc06::a16f       10     3437      ❌     DataPacket     ✔️      fr-mrs-wg-002 
  🇫🇷    France          Paris               10.124.0.116  193.32.126.66    2a03:1b20:9:f011::a01f     20     3116      ✔️     31173          ✔️      fr-par-wg-001 
@@ -166,8 +152,6 @@ Total active proxies: 530
  🇫🇷    France          Paris               10.124.1.11   185.244.213.2    2001:ac8:25:3c::f001       20     3265      ❌     M247           ✔️      fr-par-wg-103 
  🇫🇷    France          Paris               10.124.1.78   95.173.222.2     2a02:6ea0:1901:2::f001     10     3332      ❌     DataPacket     ✔️      fr-par-wg-301 
  🇫🇷    France          Paris               10.124.1.79   95.173.222.31    2a02:6ea0:1901:3::f001     10     3333      ❌     DataPacket     ✔️      fr-par-wg-302 
- 🇬🇧    UK              Glasgow             10.124.0.246  185.201.188.3    2a06:3040:d:410::f001      10     3246      ❌     HostRoyale     ✔️      gb-glw-wg-001 
- 🇬🇧    UK              Glasgow             10.124.0.247  185.201.188.33   2a06:3040:d:410::f101      10     3247      ❌     HostRoyale     ✔️      gb-glw-wg-002 
  🇬🇧    UK              London              10.124.0.59   141.98.252.67    2a03:1b20:7:f011::a01f     20     3059      ✔️     31173          ✔️      gb-lon-wg-001 
  🇬🇧    UK              London              10.124.0.60   141.98.252.68    2a03:1b20:7:f011::a02f     20     3060      ✔️     31173          ✔️      gb-lon-wg-002 
  🇬🇧    UK              London              10.124.1.16   185.195.232.66   2a03:1b20:7:f011::a11f     20     3270      ✔️     31173          ✔️      gb-lon-wg-003 
@@ -240,7 +224,6 @@ Total active proxies: 530
  🇳🇱    Netherlands     Amsterdam           10.124.0.244  185.184.222.3    2a07:d883:700:1::f001      100    3244      ✔️     xtom           ✔️      nl-ams-wg-301 
  🇳🇱    Netherlands     Amsterdam           10.124.0.245  185.184.222.166  2a07:d883:700:2::f001      100    3245      ✔️     xtom           ✔️      nl-ams-wg-302 
  🇳🇱    Netherlands     Amsterdam           10.124.1.121  185.184.222.209  2a07:d883:700:3::f001      100    3375      ✔️     xtom           ✔️      nl-ams-wg-303 
- 🇳🇱    Netherlands     Amsterdam           10.124.1.48   62.101.160.3     2a06:3040:31:601::f101     100    3302      ❌     HostRoyale     ✔️      nl-ams-wg-402 
  🇳🇴    Norway          Oslo                10.124.0.6    176.125.235.71   2a02:20c8:4124::a01f       10     3006      ✔️     Blix           ✔️      no-osl-wg-001 
  🇳🇴    Norway          Oslo                10.124.0.108  176.125.235.72   2a02:20c8:4124::a02f       10     3108      ✔️     Blix           ✔️      no-osl-wg-002 
  🇳🇴    Norway          Oslo                10.124.0.109  176.125.235.73   2a02:20c8:4124::a03f       10     3109      ✔️     Blix           ✔️      no-osl-wg-003 
@@ -265,7 +248,6 @@ Total active proxies: 530
  🇵🇱    Poland          Warsaw              10.124.2.46   146.70.144.34    2a0d:5600:13:c47::a02f     10     3554      ❌     M247           ✔️      pl-waw-wg-202 
  🇵🇹    Portugal        Lisbon              10.124.0.198  149.88.20.206    2a02:6ea0:fb01:1::f001     10     3198      ❌     DataPacket     ✔️      pt-lis-wg-201 
  🇵🇹    Portugal        Lisbon              10.124.0.199  149.88.20.193    2a02:6ea0:fb01:2::f002     10     3199      ❌     DataPacket     ✔️      pt-lis-wg-202 
- 🇵🇹    Portugal        Lisbon              10.124.1.75   185.92.210.195   2a06:3040:0:1410::f001     10     3329      ❌     HostRoyale     ✔️      pt-lis-wg-301 
  🇷🇴    Romania         Bucharest           10.124.1.25   37.120.246.130   2a04:9dc0:0:136::f001      20     3279      ❌     M247           ✔️      ro-buh-wg-011 
  🇷🇴    Romania         Bucharest           10.124.1.27   135.136.63.2     2a04:9dc0:0:135::f001      20     3281      ❌     M247           ✔️      ro-buh-wg-012 
  🇷🇴    Romania         Bucharest           10.124.2.9    135.136.63.130   2a04:9dc0:0:134::f001      20     3517      ❌     M247           ✔️      ro-buh-wg-013 
@@ -310,8 +292,6 @@ Total active proxies: 530
  🇸🇬    Singapore       Singapore           10.124.1.51   146.70.199.2     2a0d:5600:d:41::f001       20     3305      ❌     M247           ✔️      sg-sin-wg-101 
  🇸🇬    Singapore       Singapore           10.124.1.52   146.70.199.130   2a0d:5600:d:42::f001       20     3306      ❌     M247           ✔️      sg-sin-wg-102 
  🇸🇬    Singapore       Singapore           10.124.1.54   135.136.98.130   2a0d:5600:d:43::f001       20     3308      ❌     M247           ✔️      sg-sin-wg-103 
- 🇸🇮    Slovenia        Ljubljana           10.124.0.248  93.115.0.3       2a06:3040:7:210::f001      10     3248      ❌     HostRoyale     ✔️      si-lju-wg-001 
- 🇸🇮    Slovenia        Ljubljana           10.124.0.249  93.115.0.33      2a06:3040:7:210::f101      10     3249      ❌     HostRoyale     ✔️      si-lju-wg-002 
  🇸🇰    Slovakia        Bratislava          10.124.2.3    138.199.34.129   2a02:6ea0:2901:1::f001     10     3511      ❌     DataPacket     ✔️      sk-bts-wg-001 
  🇸🇰    Slovakia        Bratislava          10.124.2.4    138.199.34.143   2a02:6ea0:2901::a02f       10     3512      ❌     DataPacket     ✔️      sk-bts-wg-002 
  🇹🇭    Thailand        Bangkok             10.124.1.4    156.59.50.194    2602:ffe4:c09:10a::f001    10     3258      ❌     Zenlayer       ✔️      th-bkk-wg-001 
@@ -330,7 +310,6 @@ Total active proxies: 530
  🇺🇸    USA             Atlanta, GA         10.124.1.135  23.234.110.127   2607:9000:c00:36::f001     10     3389      ❌     Tzulo          ✔️      us-atl-wg-406 
  🇺🇸    USA             Atlanta, GA         10.124.1.136  23.234.111.3     2607:9000:c00:37::f001     10     3390      ❌     Tzulo          ✔️      us-atl-wg-407 
  🇺🇸    USA             Atlanta, GA         10.124.1.137  23.234.111.127   2607:9000:c00:38::f001     10     3391      ❌     Tzulo          ✔️      us-atl-wg-408 
- 🇺🇸    USA             Boston, MA          10.124.0.85   43.225.189.131   2a06:3040:12:610::a01f     10     3085      ❌     HostRoyale     ✔️      us-bos-wg-001 
  🇺🇸    USA             Boston, MA          10.124.0.127  149.40.50.98     2a02:6ea0:f901::a01f       10     3127      ❌     DataPacket     ✔️      us-bos-wg-101 
  🇺🇸    USA             Boston, MA          10.124.0.197  149.40.50.112    2a02:6ea0:f901:1::a02f     10     3197      ❌     DataPacket     ✔️      us-bos-wg-102 
  🇺🇸    USA             Chicago, IL         10.124.0.80   135.136.54.2     2a0d:5600:144:30::f001     20     3080      ❌     M247           ✔️      us-chi-wg-101 
@@ -361,9 +340,6 @@ Total active proxies: 530
  🇺🇸    USA             Dallas, TX          10.124.1.226  37.19.200.156    2a02:6ea0:d20c:3::b72f     10     3480      ❌     DataPacket     ✔️      us-dal-wg-401 
  🇺🇸    USA             Dallas, TX          10.124.1.225  37.19.200.143    2a02:6ea0:d20c:2::b71f     10     3479      ❌     DataPacket     ✔️      us-dal-wg-402 
  🇺🇸    USA             Dallas, TX          10.124.1.224  37.19.200.130    2a02:6ea0:d20c:1::f001     10     3478      ❌     DataPacket     ✔️      us-dal-wg-403 
- 🇺🇸    USA             Dallas, TX          10.124.1.171  103.102.246.3    2a01:4740:2::f001          10     3425      ❌     HostRoyale     ✔️      us-dal-wg-601 
- 🇺🇸    USA             Dallas, TX          10.124.1.173  103.102.247.3    2a01:4740:2::f201          10     3427      ❌     HostRoyale     ✔️      us-dal-wg-603 
- 🇺🇸    USA             Dallas, TX          10.124.1.174  103.102.247.127  2a01:4740:2::f301          10     3428      ❌     HostRoyale     ✔️      us-dal-wg-604 
  🇺🇸    USA             Dallas, TX          10.124.2.88   23.234.104.2     2607:9000:b00:31::f001     20     3596      ❌     Tzulo          ✔️      us-dal-wg-701 
  🇺🇸    USA             Dallas, TX          10.124.2.89   23.234.104.127   2607:9000:b00:32::f001     20     3597      ❌     Tzulo          ✔️      us-dal-wg-702 
  🇺🇸    USA             Dallas, TX          10.124.2.101  23.234.105.2     2607:9000:b00:33::f001     20     3609      ❌     Tzulo          ✔️      us-dal-wg-703 
@@ -383,8 +359,6 @@ Total active proxies: 530
  🇺🇸    USA             Denver, CO          10.124.1.36   23.234.70.127    2607:9000:2000:46::f001    10     3290      ❌     Tzulo          ✔️      us-den-wg-206 
  🇺🇸    USA             Denver, CO          10.124.1.37   23.234.71.2      2607:9000:2000:47::f001    10     3291      ❌     Tzulo          ✔️      us-den-wg-207 
  🇺🇸    USA             Denver, CO          10.124.1.38   23.234.71.127    2607:9000:2000:48::f001    10     3292      ❌     Tzulo          ✔️      us-den-wg-208 
- 🇺🇸    USA             Detroit, MI         10.124.0.16   185.141.119.131  2a06:3040:11:610::f001     10     3016      ❌     HostRoyale     ✔️      us-det-wg-001 
- 🇺🇸    USA             Detroit, MI         10.124.0.23   185.141.119.161  2a06:3040:11:610::f101     10     3023      ❌     HostRoyale     ✔️      us-det-wg-002 
  🇺🇸    USA             Houston, TX         10.124.1.205  37.19.221.130    2a02:6ea0:e001::f001       10     3459      ❌     DataPacket     ✔️      us-hou-wg-001 
  🇺🇸    USA             Houston, TX         10.124.1.193  37.19.221.143    2a02:6ea0:e001:1::f001     10     3447      ❌     DataPacket     ✔️      us-hou-wg-002 
  🇺🇸    USA             Houston, TX         10.124.1.194  37.19.221.156    2a02:6ea0:e001:2::b55f     10     3448      ❌     DataPacket     ✔️      us-hou-wg-003 
@@ -413,10 +387,6 @@ Total active proxies: 530
  🇺🇸    USA             Los Angeles, CA     10.124.0.209  23.160.24.127    2602:fa45::f101            10     3209      ❌     xtom           ✔️      us-lax-wg-606 
  🇺🇸    USA             Los Angeles, CA     10.124.1.128  23.168.216.3     2602:f99d::f001            10     3382      ❌     xtom           ✔️      us-lax-wg-607 
  🇺🇸    USA             Los Angeles, CA     10.124.1.129  23.168.216.127   2602:f99d::f101            10     3383      ❌     xtom           ✔️      us-lax-wg-608 
- 🇺🇸    USA             Los Angeles, CA     10.124.1.175  103.251.26.3     2a01:4740:3::f001          10     3429      ❌     HostRoyale     ✔️      us-lax-wg-701 
- 🇺🇸    USA             Los Angeles, CA     10.124.1.181  103.251.26.127   2a01:4740:3::f101          10     3435      ❌     HostRoyale     ✔️      us-lax-wg-702 
- 🇺🇸    USA             Los Angeles, CA     10.124.1.176  103.251.27.3     2a01:4740:3::f201          10     3430      ❌     HostRoyale     ✔️      us-lax-wg-703 
- 🇺🇸    USA             Los Angeles, CA     10.124.1.182  103.251.27.127   2a01:4740:3::f301          10     3436      ❌     HostRoyale     ✔️      us-lax-wg-704 
  🇺🇸    USA             Miami, FL           10.124.1.204  45.134.142.219   2a02:6ea0:cc1f:2::b62f     10     3458      ❌     DataPacket     ✔️      us-mia-wg-001 
  🇺🇸    USA             Miami, FL           10.124.1.200  45.134.142.206   2a02:6ea0:cc1f:1::b61f     10     3454      ❌     DataPacket     ✔️      us-mia-wg-002 
  🇺🇸    USA             Miami, FL           10.124.1.199  45.134.142.193   2a02:6ea0:cc1f::f001       10     3453      ❌     DataPacket     ✔️      us-mia-wg-003 
@@ -471,9 +441,6 @@ Total active proxies: 530
  🇺🇸    USA             Ashburn, VA         10.124.2.22   185.156.46.130   2a02:6ea0:e206:1::a01f     10     3530      ❌     DataPacket     ✔️      us-qas-wg-101 
  🇺🇸    USA             Ashburn, VA         10.124.2.23   185.156.46.143   2a02:6ea0:e206:2::a02f     10     3531      ❌     DataPacket     ✔️      us-qas-wg-102 
  🇺🇸    USA             Ashburn, VA         10.124.2.24   185.156.46.156   2a02:6ea0:e206:3::a03f     10     3532      ❌     DataPacket     ✔️      us-qas-wg-103 
- 🇺🇸    USA             Ashburn, VA         10.124.1.167  103.81.230.3     2a01:4740:1::f001          10     3421      ❌     HostRoyale     ✔️      us-qas-wg-201 
- 🇺🇸    USA             Ashburn, VA         10.124.1.169  103.81.231.3     2a01:4740:1::f201          10     3423      ❌     HostRoyale     ✔️      us-qas-wg-203 
- 🇺🇸    USA             Ashburn, VA         10.124.1.170  103.81.231.127   2a01:4740:1::f301          10     3424      ❌     HostRoyale     ✔️      us-qas-wg-204 
  🇺🇸    USA             Ashburn, VA         10.124.2.80   23.234.96.2      2607:9000:900:31::f001     20     3588      ❌     Tzulo          ✔️      us-qas-wg-301 
  🇺🇸    USA             Ashburn, VA         10.124.2.81   23.234.96.127    2607:9000:900:32::f001     20     3589      ❌     Tzulo          ✔️      us-qas-wg-302 
  🇺🇸    USA             Ashburn, VA         10.124.2.82   23.234.97.2      2607:9000:900:33::f001     20     3590      ❌     Tzulo          ✔️      us-qas-wg-303 
@@ -500,8 +467,6 @@ Total active proxies: 530
  🇺🇸    USA             Seattle, WA         10.124.1.105  23.234.82.127    2607:9000:5000:36::f001    10     3359      ❌     Tzulo          ✔️      us-sea-wg-406 
  🇺🇸    USA             Seattle, WA         10.124.1.106  23.234.83.2      2607:9000:5000:37::f001    10     3360      ❌     Tzulo          ✔️      us-sea-wg-407 
  🇺🇸    USA             Seattle, WA         10.124.1.107  23.234.83.127    2607:9000:5000:38::f001    10     3361      ❌     Tzulo          ✔️      us-sea-wg-408 
- 🇺🇸    USA             San Francisco, CA   10.124.1.14   45.153.102.3     2a06:3040:9:610::f101      10     3268      ❌     HostRoyale     ✔️      us-sfo-wg-001 
- 🇺🇸    USA             San Francisco, CA   10.124.1.15   194.126.179.3    2a06:3040:9:610::f201      10     3269      ❌     HostRoyale     ✔️      us-sfo-wg-002 
  🇺🇸    USA             San Jose, CA        10.124.0.107  23.144.160.67    2604:e8c0:6::f001          100    3107      ✔️     xtom           ✔️      us-sjc-wg-001 
  🇺🇸    USA             San Jose, CA        10.124.0.160  23.144.160.86    2604:e8c0:6::f101          100    3160      ✔️     xtom           ✔️      us-sjc-wg-002 
  🇺🇸    USA             San Jose, CA        10.124.0.161  23.144.160.106   2604:e8c0:6::f201          100    3161      ✔️     xtom           ✔️      us-sjc-wg-003 
@@ -525,8 +490,6 @@ Total active proxies: 530
  🇺🇸    USA             Salt Lake City, UT  10.124.1.145  23.234.115.127   2607:9000:d00:9::f001      10     3399      ❌     Tzulo          ✔️      us-slc-wg-308 
  🇺🇸    USA             McAllen, TX         10.124.0.250  79.127.222.194   2a02:6ea0:fe00:1::f001     10     3250      ❌     DataPacket     ✔️      us-txc-wg-001 
  🇺🇸    USA             McAllen, TX         10.124.0.251  79.127.222.207   2a02:6ea0:fe00:2::f001     10     3251      ❌     DataPacket     ✔️      us-txc-wg-002 
- 🇺🇸    USA             Secaucus, NJ        10.124.0.29   104.36.50.3      2a06:3040:22:620::f001     10     3029      ❌     HostRoyale     ✔️      us-uyk-wg-201 
- 🇺🇸    USA             Secaucus, NJ        10.124.0.169  104.36.50.33     2a06:3040:22:620::f101     10     3169      ❌     HostRoyale     ✔️      us-uyk-wg-202 
  🇺🇸    USA             Washington DC       10.124.1.108  185.213.193.3    2604:980:1002:11::f001     10     3362      ❌     Zenlayer       ✔️      us-was-wg-001 
  🇺🇸    USA             Washington DC       10.124.1.109  185.213.193.127  2604:980:1002:11::f101     10     3363      ❌     Zenlayer       ✔️      us-was-wg-002 
  🇿🇦    South Africa    Johannesburg        10.124.2.59   154.47.30.130    2a02:6ea0:f206::f001       10     3567      ❌     DataPacket     ✔️      za-jnb-wg-001 
