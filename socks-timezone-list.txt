@@ -102,7 +102,6 @@
 10.124.0.54 Europe/Berlin
 10.124.1.23 Europe/Berlin
 10.124.1.26 Europe/Berlin
-10.124.0.240 Europe/Berlin
 10.124.1.238 Europe/Berlin
 10.124.1.241 Europe/Berlin
 10.124.1.242 Europe/Berlin

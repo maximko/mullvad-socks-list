@@ -1,5 +1,5 @@
-Date: 2026-11-29 20-53-01 UTC
-Total active proxies: 493
+Date: 2026-11-30 08-58-56 UTC
+Total active proxies: 492
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -105,7 +105,6 @@ Total active proxies: 493
  🇩🇪    Germany         Frankfurt           10.124.0.54   185.213.155.74   2a03:1b20:6:f011::f101     20     3054      ✔️     31173          ✔️      de-fra-wg-002 
  🇩🇪    Germany         Frankfurt           10.124.1.23   185.209.196.73   2a03:1b20:6:f011::f201     20     3277      ✔️     31173          ✔️      de-fra-wg-003 
  🇩🇪    Germany         Frankfurt           10.124.1.26   185.209.196.74   2a03:1b20:6:f011::f301     20     3280      ✔️     31173          ✔️      de-fra-wg-004 
- 🇩🇪    Germany         Frankfurt           10.124.0.240  185.209.196.75   2a03:1b20:6:f011::f401     20     3240      ✔️     31173          ✔️      de-fra-wg-005 
  🇩🇪    Germany         Frankfurt           10.124.1.238  146.70.117.2     2001:ac8:20:269::f001      20     3492      ❌     M247           ✔️      de-fra-wg-101 
  🇩🇪    Germany         Frankfurt           10.124.1.241  135.136.19.2     2001:ac8:20:271::f001      20     3495      ❌     M247           ✔️      de-fra-wg-103 
  🇩🇪    Germany         Frankfurt           10.124.1.242  135.136.19.130   2001:ac8:20:272::f001      20     3496      ❌     M247           ✔️      de-fra-wg-104 
