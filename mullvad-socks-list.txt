@@ -1,5 +1,5 @@
-Date: 2026-11-30 08-58-56 UTC
-Total active proxies: 492
+Date: 2026-12-01 03-08-48 UTC
+Total active proxies: 489
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -137,9 +137,6 @@ Total active proxies: 492
  🇫🇮    Finland         Helsinki            10.124.2.54   193.138.7.157    2a02:ed04:3581:2::f001     10     3562      ✔️     Blix           ✔️      fi-hel-wg-102 
  🇫🇮    Finland         Helsinki            10.124.2.55   193.138.7.177    2a02:ed04:3581:3::f001     10     3563      ✔️     Blix           ✔️      fi-hel-wg-103 
  🇫🇮    Finland         Helsinki            10.124.2.56   193.138.7.197    2a02:ed04:3581:4::f001     10     3564      ✔️     Blix           ✔️      fi-hel-wg-104 
- 🇫🇮    Finland         Helsinki            10.124.0.155  185.65.133.5     2a03:1b20:d:f011:1::f001   40     3155      ✔️     31173          ✔️      fi-hel-wg-201 
- 🇫🇮    Finland         Helsinki            10.124.0.194  185.65.133.85    2a03:1b20:d:f011:2::f001   40     3194      ✔️     31173          ✔️      fi-hel-wg-202 
- 🇫🇮    Finland         Helsinki            10.124.0.210  185.65.133.165   2a03:1b20:d:f011:3::f001   40     3210      ✔️     31173          ✔️      fi-hel-wg-203 
  🇫🇷    France          Marseille           10.124.0.45   138.199.15.162   2a02:6ea0:dc05::a15f       10     3045      ❌     DataPacket     ✔️      fr-mrs-wg-001 
  🇫🇷    France          Marseille           10.124.1.183  138.199.15.146   2a02:6ea0:dc06::a16f       10     3437      ❌     DataPacket     ✔️      fr-mrs-wg-002 
  🇫🇷    France          Paris               10.124.0.116  193.32.126.66    2a03:1b20:9:f011::a01f     20     3116      ✔️     31173          ✔️      fr-par-wg-001 
