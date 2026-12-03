@@ -161,6 +161,8 @@
 10.124.1.117 Europe/London
 10.124.0.31 Europe/London
 10.124.0.32 Europe/London
+10.124.0.34 Europe/London
+10.124.0.88 Europe/London
 10.124.1.163 Europe/London
 10.124.0.159 Europe/Athens
 10.124.0.166 Europe/Athens
@@ -195,6 +197,8 @@
 10.124.0.136 Asia/Tokyo
 10.124.0.237 Asia/Tokyo
 10.124.1.218 Asia/Tokyo
+10.124.0.201 Europe/Berlin
+10.124.0.229 Europe/Berlin
 10.124.1.118 Asia/Tokyo
 10.124.1.119 Asia/Tokyo
 10.124.1.120 Asia/Tokyo
@@ -256,7 +260,6 @@
 10.124.0.2 Europe/Stockholm
 10.124.0.183 Europe/Stockholm
 10.124.0.28 Europe/Stockholm
-10.124.0.185 Europe/Stockholm
 10.124.0.18 Europe/Stockholm
 10.124.0.38 Europe/Stockholm
 10.124.0.190 Europe/Stockholm
