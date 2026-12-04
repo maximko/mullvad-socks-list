@@ -1,5 +1,5 @@
-Date: 2026-12-03 08-12-47 UTC
-Total active proxies: 492
+Date: 2026-12-04 08-08-03 UTC
+Total active proxies: 495
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -429,6 +429,9 @@ Total active proxies: 492
  🇺🇸    USA             New York, NY        10.124.1.29   23.234.102.127   2607:9000:a000:36::f001    10     3283      ❌     Tzulo          ✔️      us-nyc-wg-806 
  🇺🇸    USA             New York, NY        10.124.1.165  23.234.103.3     2607:9000:a000:37::f001    10     3419      ❌     Tzulo          ✔️      us-nyc-wg-807 
  🇺🇸    USA             New York, NY        10.124.1.166  23.234.103.127   2607:9000:a000:38::f001    10     3420      ❌     Tzulo          ✔️      us-nyc-wg-808 
+ 🇺🇸    USA             Portland, OR        10.124.0.1    23.167.56.2      2602:f9cb::1:f001          100    3001      ✔️     xtom           ✔️      us-pdx-wg-001 
+ 🇺🇸    USA             Portland, OR        10.124.0.230  23.166.200.3     2602:f9cb::2:f001          100    3230      ✔️     xtom           ✔️      us-pdx-wg-002 
+ 🇺🇸    USA             Portland, OR        10.124.0.238  23.167.40.2      2602:f9cb::3:f001          100    3238      ✔️     xtom           ✔️      us-pdx-wg-003 
  🇺🇸    USA             Phoenix, AZ         10.124.1.146  23.234.88.3      2607:9000:700:41::f001     10     3400      ❌     Tzulo          ✔️      us-phx-wg-201 
  🇺🇸    USA             Phoenix, AZ         10.124.1.147  23.234.88.127    2607:9000:700:42::f001     10     3401      ❌     Tzulo          ✔️      us-phx-wg-202 
  🇺🇸    USA             Phoenix, AZ         10.124.1.148  23.234.89.3      2607:9000:700:43::f001     10     3402      ❌     Tzulo          ✔️      us-phx-wg-203 
