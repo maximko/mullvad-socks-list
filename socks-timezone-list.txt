@@ -134,6 +134,11 @@
 10.124.2.54 Europe/Helsinki
 10.124.2.55 Europe/Helsinki
 10.124.2.56 Europe/Helsinki
+10.124.0.155 Europe/Helsinki
+10.124.0.194 Europe/Helsinki
+10.124.0.210 Europe/Helsinki
+10.124.1.63 Europe/Amsterdam
+10.124.1.64 Europe/Amsterdam
 10.124.0.45 Europe/Paris
 10.124.1.183 Europe/Paris
 10.124.0.116 Europe/Paris
@@ -330,6 +335,8 @@
 10.124.2.77 America/Los_Angeles
 10.124.2.78 America/Chicago
 10.124.2.79 America/Chicago
+10.124.0.142 America/Chicago
+10.124.0.200 America/Chicago
 10.124.1.226 America/Chicago
 10.124.1.225 America/Chicago
 10.124.1.224 America/Chicago
