@@ -119,6 +119,7 @@
 10.124.1.249 Europe/Tallinn
 10.124.2.6 Europe/Tallinn
 10.124.2.7 Europe/Tallinn
+10.124.0.252 Europe/Amsterdam
 10.124.0.33 Europe/Madrid
 10.124.0.73 Europe/Madrid
 10.124.0.123 Europe/Madrid
@@ -151,6 +152,7 @@
 10.124.1.11 Europe/Paris
 10.124.1.78 Europe/Paris
 10.124.1.79 Europe/Paris
+10.124.0.246 Europe/London
 10.124.0.247 Europe/London
 10.124.0.59 Europe/London
 10.124.0.60 Europe/London
@@ -255,6 +257,8 @@
 10.124.2.46 Europe/Warsaw
 10.124.0.198 Europe/Lisbon
 10.124.0.199 Europe/Lisbon
+10.124.1.75 Europe/Amsterdam
+10.124.1.76 Europe/Amsterdam
 10.124.1.25 Europe/Bucharest
 10.124.1.27 Europe/Bucharest
 10.124.2.9 Europe/Bucharest

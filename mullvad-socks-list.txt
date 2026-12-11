@@ -1,5 +1,5 @@
-Date: 2026-12-10 23-30-36 UTC
-Total active proxies: 509
+Date: 2026-12-11 15-46-00 UTC
+Total active proxies: 513
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -122,6 +122,7 @@ Total active proxies: 509
  🇪🇪    Estonia         Tallinn             10.124.1.249  213.232.112.3    2a07:d883:704:1::f001      100    3503      ✔️     xtom           ✔️      ee-tll-wg-101 
  🇪🇪    Estonia         Tallinn             10.124.2.6    213.232.112.166  2a07:d883:704:2::f001      100    3514      ✔️     xtom           ✔️      ee-tll-wg-102 
  🇪🇪    Estonia         Tallinn             10.124.2.7    213.232.112.209  2a07:d883:704:3::f001      100    3515      ✔️     xtom           ✔️      ee-tll-wg-103 
+ 🇪🇸    Spain           Barcelona           10.124.0.252  136.176.237.3    2a09:9b84::1:f001          10     3252      ❌     Eisenia        ✔️      es-bcn-wg-001 
  🇪🇸    Spain           Barcelona           10.124.0.33   146.70.22.130    2001:ac8:35:1::f001        20     3033      ❌     M247           ✔️      es-bcn-wg-101 
  🇪🇸    Spain           Barcelona           10.124.0.73   135.136.126.2    2001:ac8:17:20::f001       20     3073      ❌     M247           ✔️      es-bcn-wg-102 
  🇪🇸    Spain           Barcelona           10.124.0.123  135.136.126.130  2001:ac8:17:30::f001       20     3123      ❌     M247           ✔️      es-bcn-wg-103 
@@ -154,6 +155,7 @@ Total active proxies: 509
  🇫🇷    France          Paris               10.124.1.11   185.244.213.2    2001:ac8:25:3c::f001       20     3265      ❌     M247           ✔️      fr-par-wg-103 
  🇫🇷    France          Paris               10.124.1.78   95.173.222.2     2a02:6ea0:1901:2::f001     10     3332      ❌     DataPacket     ✔️      fr-par-wg-301 
  🇫🇷    France          Paris               10.124.1.79   95.173.222.31    2a02:6ea0:1901:3::f001     10     3333      ❌     DataPacket     ✔️      fr-par-wg-302 
+ 🇬🇧    UK              Glasgow             10.124.0.246  134.49.92.3      2a12:602::1:f001           10     3246      ❌     Eisenia        ✔️      gb-glw-wg-001 
  🇬🇧    UK              Glasgow             10.124.0.247  134.49.92.126    2a12:602::2:f001           10     3247      ❌     Eisenia        ✔️      gb-glw-wg-002 
  🇬🇧    UK              London              10.124.0.59   141.98.252.67    2a03:1b20:7:f011::a01f     20     3059      ✔️     31173          ✔️      gb-lon-wg-001 
  🇬🇧    UK              London              10.124.0.60   141.98.252.68    2a03:1b20:7:f011::a02f     20     3060      ✔️     31173          ✔️      gb-lon-wg-002 
@@ -258,6 +260,8 @@ Total active proxies: 509
  🇵🇱    Poland          Warsaw              10.124.2.46   146.70.144.34    2a0d:5600:13:c47::a02f     10     3554      ❌     M247           ✔️      pl-waw-wg-202 
  🇵🇹    Portugal        Lisbon              10.124.0.198  149.88.20.206    2a02:6ea0:fb01:1::f001     10     3198      ❌     DataPacket     ✔️      pt-lis-wg-201 
  🇵🇹    Portugal        Lisbon              10.124.0.199  149.88.20.193    2a02:6ea0:fb01:2::f002     10     3199      ❌     DataPacket     ✔️      pt-lis-wg-202 
+ 🇵🇹    Portugal        Lisbon              10.124.1.75   136.176.236.3    2a09:9b83::1:f001          10     3329      ❌     Eisenia        ✔️      pt-lis-wg-301 
+ 🇵🇹    Portugal        Lisbon              10.124.1.76   136.176.236.126  2a09:9b83::2:f001          10     3330      ❌     Eisenia        ✔️      pt-lis-wg-302 
  🇷🇴    Romania         Bucharest           10.124.1.25   37.120.246.130   2a04:9dc0:0:136::f001      20     3279      ❌     M247           ✔️      ro-buh-wg-011 
  🇷🇴    Romania         Bucharest           10.124.1.27   135.136.63.2     2a04:9dc0:0:135::f001      20     3281      ❌     M247           ✔️      ro-buh-wg-012 
  🇷🇴    Romania         Bucharest           10.124.2.9    135.136.63.130   2a04:9dc0:0:134::f001      20     3517      ❌     M247           ✔️      ro-buh-wg-013 
