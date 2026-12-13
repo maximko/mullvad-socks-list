@@ -119,7 +119,7 @@
 10.124.1.249 Europe/Tallinn
 10.124.2.6 Europe/Tallinn
 10.124.2.7 Europe/Tallinn
-10.124.0.252 Europe/Amsterdam
+10.124.0.252 Europe/Madrid
 10.124.0.33 Europe/Madrid
 10.124.0.73 Europe/Madrid
 10.124.0.123 Europe/Madrid
@@ -247,9 +247,9 @@
 10.124.1.82 America/Lima
 10.124.0.145 Asia/Manila
 10.124.0.146 Asia/Manila
-10.124.1.30 Europe/Berlin
-10.124.1.31 Europe/Berlin
-10.124.1.32 Europe/Berlin
+10.124.1.30 Europe/Warsaw
+10.124.1.31 Europe/Warsaw
+10.124.1.32 Europe/Warsaw
 10.124.1.219 Europe/Warsaw
 10.124.1.220 Europe/Warsaw
 10.124.1.221 Europe/Warsaw
@@ -257,8 +257,8 @@
 10.124.2.46 Europe/Warsaw
 10.124.0.198 Europe/Lisbon
 10.124.0.199 Europe/Lisbon
-10.124.1.75 Europe/Amsterdam
-10.124.1.76 Europe/Amsterdam
+10.124.1.75 Europe/Lisbon
+10.124.1.76 Europe/Lisbon
 10.124.1.25 Europe/Bucharest
 10.124.1.27 Europe/Bucharest
 10.124.2.9 Europe/Bucharest
