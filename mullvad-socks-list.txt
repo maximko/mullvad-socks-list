@@ -1,5 +1,5 @@
-Date: 2026-12-13 22-14-17 UTC
-Total active proxies: 513
+Date: 2026-12-14 14-53-02 UTC
+Total active proxies: 512
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -208,7 +208,7 @@ Total active proxies: 513
  🇯🇵    Japan           Osaka               10.124.0.56   194.127.166.2    2a07:d883:600:1::f001      100    3056      ✔️     xtom           ✔️      jp-osa-wg-101 
  🇯🇵    Japan           Osaka               10.124.0.136  194.127.166.81   2a07:d883:600:2::f001      100    3136      ✔️     xtom           ✔️      jp-osa-wg-102 
  🇯🇵    Japan           Osaka               10.124.0.237  194.127.166.161  2a07:d883:600:3::f001      100    3237      ✔️     xtom           ✔️      jp-osa-wg-103 
- 🇯🇵    Japan           Tokyo               10.124.1.218  138.199.21.239   2a02:6ea0:d31c::a15f       10     3472      ❌     DataPacket     ✔️      jp-tyo-wg-001 
+ 🇯🇵    Japan           Tokyo               10.124.1.217  138.199.21.226   2a02:6ea0:d31b::a14f       10     3471      ❌     DataPacket     ✔️      jp-tyo-wg-002 
  🇯🇵    Japan           Tokyo               10.124.0.201  185.254.75.2     2403:fbc0:7000::1:f001     100    3201      ✔️     xtom           ✔️      jp-tyo-wg-101 
  🇯🇵    Japan           Tokyo               10.124.0.229  194.36.25.2      2403:fbc0:7000::2:f001     100    3229      ✔️     xtom           ✔️      jp-tyo-wg-102 
  🇯🇵    Japan           Tokyo               10.124.1.118  146.70.201.2     2001:ac8:40:13::f001       20     3372      ❌     M247           ✔️      jp-tyo-wg-201 
@@ -295,7 +295,6 @@ Total active proxies: 513
  🇸🇪    Sweden          Stockholm           10.124.0.57   89.37.63.129     2a02:6ea0:1508:3::f001     40     3057      ✔️     DataPacket     ✔️      se-sto-wg-203 
  🇸🇪    Sweden          Stockholm           10.124.0.58   89.37.63.190     2a02:6ea0:1508:4::f001     40     3058      ✔️     DataPacket     ✔️      se-sto-wg-204 
  🇸🇪    Sweden          Stockholm           10.124.0.79   170.62.100.10    2a02:6ea0:1508:5::f001     40     3079      ✔️     DataPacket     ✔️      se-sto-wg-205 
- 🇸🇪    Sweden          Stockholm           10.124.0.115  170.62.100.66    2a02:6ea0:1508:6::f001     40     3115      ✔️     DataPacket     ✔️      se-sto-wg-206 
  🇸🇪    Sweden          Stockholm           10.124.0.128  170.62.100.129   2a02:6ea0:1508:7::f001     40     3128      ✔️     DataPacket     ✔️      se-sto-wg-207 
  🇸🇪    Sweden          Stockholm           10.124.0.129  170.62.100.170   2a02:6ea0:1508:8::f001     40     3129      ✔️     DataPacket     ✔️      se-sto-wg-208 
  🇸🇪    Sweden          Stockholm           10.124.0.130  170.62.100.211   2a02:6ea0:1508:9::f001     40     3130      ✔️     DataPacket     ✔️      se-sto-wg-209 
