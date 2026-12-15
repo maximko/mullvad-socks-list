@@ -120,6 +120,7 @@
 10.124.2.6 Europe/Tallinn
 10.124.2.7 Europe/Tallinn
 10.124.0.252 Europe/Madrid
+10.124.0.253 Europe/Madrid
 10.124.0.33 Europe/Madrid
 10.124.0.73 Europe/Madrid
 10.124.0.123 Europe/Madrid

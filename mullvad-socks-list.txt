@@ -1,5 +1,5 @@
-Date: 2026-12-14 14-53-02 UTC
-Total active proxies: 512
+Date: 2026-12-15 14-24-43 UTC
+Total active proxies: 513
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -123,6 +123,7 @@ Total active proxies: 512
  🇪🇪    Estonia         Tallinn             10.124.2.6    213.232.112.166  2a07:d883:704:2::f001      100    3514      ✔️     xtom           ✔️      ee-tll-wg-102 
  🇪🇪    Estonia         Tallinn             10.124.2.7    213.232.112.209  2a07:d883:704:3::f001      100    3515      ✔️     xtom           ✔️      ee-tll-wg-103 
  🇪🇸    Spain           Barcelona           10.124.0.252  136.176.237.3    2a09:9b84::1:f001          10     3252      ❌     Eisenia        ✔️      es-bcn-wg-001 
+ 🇪🇸    Spain           Barcelona           10.124.0.253  136.176.237.126  2a09:9b84::2:f001          10     3253      ❌     Eisenia        ✔️      es-bcn-wg-002 
  🇪🇸    Spain           Barcelona           10.124.0.33   146.70.22.130    2001:ac8:35:1::f001        20     3033      ❌     M247           ✔️      es-bcn-wg-101 
  🇪🇸    Spain           Barcelona           10.124.0.73   135.136.126.2    2001:ac8:17:20::f001       20     3073      ❌     M247           ✔️      es-bcn-wg-102 
  🇪🇸    Spain           Barcelona           10.124.0.123  135.136.126.130  2001:ac8:17:30::f001       20     3123      ❌     M247           ✔️      es-bcn-wg-103 
