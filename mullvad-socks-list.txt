@@ -1,5 +1,5 @@
-Date: 2026-12-15 14-24-43 UTC
-Total active proxies: 513
+Date: 2026-12-16 08-49-05 UTC
+Total active proxies: 521
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -30,6 +30,10 @@ Total active proxies: 513
  🇦🇺    Australia       Sydney              10.124.0.215  103.136.147.65   2a11:3:500::f101           10     3215      ❌     xtom           ✔️      au-syd-wg-102 
  🇦🇺    Australia       Sydney              10.124.0.141  103.136.147.129  2a11:3:500::f201           10     3141      ❌     xtom           ✔️      au-syd-wg-103 
  🇦🇺    Australia       Sydney              10.124.0.211  103.136.147.197  2a11:3:500::f301           10     3211      ❌     xtom           ✔️      au-syd-wg-104 
+ 🇦🇺    Australia       Sydney              10.124.2.70   136.176.238.3    2a09:9b85::1:f001          10     3578      ❌     Eisenia        ✔️      au-syd-wg-301 
+ 🇦🇺    Australia       Sydney              10.124.2.71   136.176.238.61   2a09:9b85::2:f001          10     3579      ❌     Eisenia        ✔️      au-syd-wg-302 
+ 🇦🇺    Australia       Sydney              10.124.2.72   136.176.238.119  2a09:9b85::3:f001          10     3580      ❌     Eisenia        ✔️      au-syd-wg-303 
+ 🇦🇺    Australia       Sydney              10.124.2.73   136.176.238.177  2a09:9b85::4:f001          10     3581      ❌     Eisenia        ✔️      au-syd-wg-304 
  🇧🇪    Belgium         Brussels            10.124.2.42   91.90.123.2      2001:ac8:27:88::a01f       10     3550      ❌     M247           ✔️      be-bru-wg-101 
  🇧🇪    Belgium         Brussels            10.124.2.43   194.110.115.34   2001:ac8:27:89::a02f       10     3551      ❌     M247           ✔️      be-bru-wg-102 
  🇧🇪    Belgium         Brussels            10.124.2.44   194.110.115.2    2001:ac8:27:92::a03f       10     3552      ❌     M247           ✔️      be-bru-wg-103 
@@ -40,6 +44,8 @@ Total active proxies: 513
  🇧🇷    Brazil          Fortaleza           10.124.0.12   98.98.12.182     2604:980:e007:100::f101    10     3012      ❌     Zenlayer       ✔️      br-for-wg-002 
  🇧🇷    Brazil          Sao Paulo           10.124.2.31   169.150.198.66   2a02:6ea0:d00e:1::a01f     10     3539      ❌     DataPacket     ✔️      br-sao-wg-201 
  🇧🇷    Brazil          Sao Paulo           10.124.2.32   169.150.198.79   2a02:6ea0:d00e:2::a02f     10     3540      ❌     DataPacket     ✔️      br-sao-wg-202 
+ 🇧🇷    Brazil          Sao Paulo           10.124.1.212  147.90.89.3      2a09:9b82::1:f001          10     3466      ❌     Eisenia        ✔️      br-sao-wg-301 
+ 🇧🇷    Brazil          Sao Paulo           10.124.2.2    147.90.89.61     2a09:9b82::2:f001          10     3510      ❌     Eisenia        ✔️      br-sao-wg-302 
  🇨🇦    Canada          Montreal            10.124.0.231  146.70.198.66    2a0d:5600:9:c::f001        10     3231      ❌     M247           ✔️      ca-mtr-wg-001 
  🇨🇦    Canada          Montreal            10.124.0.232  146.70.198.130   2a0d:5600:9:d::f001        10     3232      ❌     M247           ✔️      ca-mtr-wg-002 
  🇨🇦    Canada          Montreal            10.124.0.233  146.70.198.194   2a0d:5600:9:e::a02f        10     3233      ❌     M247           ✔️      ca-mtr-wg-003 
@@ -234,16 +240,14 @@ Total active proxies: 513
  🇳🇱    Netherlands     Amsterdam           10.124.0.244  185.184.222.3    2a07:d883:700:1::f001      100    3244      ✔️     xtom           ✔️      nl-ams-wg-301 
  🇳🇱    Netherlands     Amsterdam           10.124.0.245  185.184.222.166  2a07:d883:700:2::f001      100    3245      ✔️     xtom           ✔️      nl-ams-wg-302 
  🇳🇱    Netherlands     Amsterdam           10.124.1.121  185.184.222.209  2a07:d883:700:3::f001      100    3375      ✔️     xtom           ✔️      nl-ams-wg-303 
+ 🇳🇱    Netherlands     Amsterdam           10.124.0.236  136.176.239.3    2a09:9b86::1:f001          100    3236      ❌     Eisenia        ✔️      nl-ams-wg-401 
+ 🇳🇱    Netherlands     Amsterdam           10.124.1.48   136.176.239.126  2a09:9b86::2:f001          100    3302      ❌     Eisenia        ✔️      nl-ams-wg-402 
  🇳🇴    Norway          Oslo                10.124.0.6    176.125.235.71   2a02:20c8:4124::a01f       10     3006      ✔️     Blix           ✔️      no-osl-wg-001 
  🇳🇴    Norway          Oslo                10.124.0.108  176.125.235.72   2a02:20c8:4124::a02f       10     3108      ✔️     Blix           ✔️      no-osl-wg-002 
  🇳🇴    Norway          Oslo                10.124.0.109  176.125.235.73   2a02:20c8:4124::a03f       10     3109      ✔️     Blix           ✔️      no-osl-wg-003 
  🇳🇴    Norway          Oslo                10.124.0.67   141.98.253.5     2a03:1b20:c:f011:1::f001   10     3067      ✔️     31173          ✔️      no-osl-wg-101 
  🇳🇴    Norway          Oslo                10.124.0.103  141.98.253.85    2a03:1b20:c:f011:2::f001   10     3103      ✔️     31173          ✔️      no-osl-wg-102 
  🇳🇴    Norway          Oslo                10.124.0.104  141.98.253.165   2a03:1b20:c:f011:3::f001   10     3104      ✔️     31173          ✔️      no-osl-wg-103 
- 🇳🇴    Norway          Stavanger           10.124.2.38   194.127.199.2    2a02:20c8:4120::a01f       10     3546      ✔️     Blix           ✔️      no-svg-wg-001 
- 🇳🇴    Norway          Stavanger           10.124.2.39   194.127.199.31   2a02:20c8:4120::a02f       10     3547      ✔️     Blix           ✔️      no-svg-wg-002 
- 🇳🇴    Norway          Stavanger           10.124.2.40   194.127.199.62   2a02:20c8:4120::a03f       10     3548      ✔️     Blix           ✔️      no-svg-wg-003 
- 🇳🇴    Norway          Stavanger           10.124.2.41   194.127.199.93   2a02:20c8:4120::a04f       10     3549      ✔️     Blix           ✔️      no-svg-wg-004 
  🇳🇿    New Zealand     Auckland            10.124.0.218  103.75.11.50     2404:f780:5:deb::f001      10     3218      ❌     hostuniversal  ✔️      nz-akl-wg-301 
  🇳🇿    New Zealand     Auckland            10.124.0.219  103.75.11.66     2404:f780:5:dec::c02f      10     3219      ❌     hostuniversal  ✔️      nz-akl-wg-302 
  🇳🇿    New Zealand     Auckland            10.124.0.5    103.75.11.98     2404:f780:5:def::f201      10     3005      ❌     hostuniversal  ✔️      nz-akl-wg-303 
@@ -373,6 +377,8 @@ Total active proxies: 513
  🇺🇸    USA             Denver, CO          10.124.1.36   23.234.70.127    2607:9000:2000:46::f001    10     3290      ❌     Tzulo          ✔️      us-den-wg-206 
  🇺🇸    USA             Denver, CO          10.124.1.37   23.234.71.2      2607:9000:2000:47::f001    10     3291      ❌     Tzulo          ✔️      us-den-wg-207 
  🇺🇸    USA             Denver, CO          10.124.1.38   23.234.71.127    2607:9000:2000:48::f001    10     3292      ❌     Tzulo          ✔️      us-den-wg-208 
+ 🇺🇸    USA             Detroit, MI         10.124.0.16   147.90.111.3     2a12:605::1:f001           10     3016      ❌     Eisenia        ✔️      us-det-wg-001 
+ 🇺🇸    USA             Detroit, MI         10.124.0.23   147.90.111.126   2a12:605::2:f001           10     3023      ❌     Eisenia        ✔️      us-det-wg-002 
  🇺🇸    USA             Houston, TX         10.124.1.205  37.19.221.130    2a02:6ea0:e001::f001       10     3459      ❌     DataPacket     ✔️      us-hou-wg-001 
  🇺🇸    USA             Houston, TX         10.124.1.193  37.19.221.143    2a02:6ea0:e001:1::f001     10     3447      ❌     DataPacket     ✔️      us-hou-wg-002 
  🇺🇸    USA             Houston, TX         10.124.1.194  37.19.221.156    2a02:6ea0:e001:2::b55f     10     3448      ❌     DataPacket     ✔️      us-hou-wg-003 
@@ -487,6 +493,8 @@ Total active proxies: 513
  🇺🇸    USA             Seattle, WA         10.124.1.105  23.234.82.127    2607:9000:5000:36::f001    10     3359      ❌     Tzulo          ✔️      us-sea-wg-406 
  🇺🇸    USA             Seattle, WA         10.124.1.106  23.234.83.2      2607:9000:5000:37::f001    10     3360      ❌     Tzulo          ✔️      us-sea-wg-407 
  🇺🇸    USA             Seattle, WA         10.124.1.107  23.234.83.127    2607:9000:5000:38::f001    10     3361      ❌     Tzulo          ✔️      us-sea-wg-408 
+ 🇺🇸    USA             San Francisco, CA   10.124.1.14   158.173.195.3    2a09:9b81::1:f001          10     3268      ❌     Eisenia        ✔️      us-sfo-wg-001 
+ 🇺🇸    USA             San Francisco, CA   10.124.1.15   158.173.195.126  2a09:9b81::2:f001          10     3269      ❌     Eisenia        ✔️      us-sfo-wg-002 
  🇺🇸    USA             San Jose, CA        10.124.0.107  23.144.160.67    2604:e8c0:6::f001          100    3107      ✔️     xtom           ✔️      us-sjc-wg-001 
  🇺🇸    USA             San Jose, CA        10.124.0.160  23.144.160.86    2604:e8c0:6::f101          100    3160      ✔️     xtom           ✔️      us-sjc-wg-002 
  🇺🇸    USA             San Jose, CA        10.124.0.161  23.144.160.106   2604:e8c0:6::f201          100    3161      ✔️     xtom           ✔️      us-sjc-wg-003 
