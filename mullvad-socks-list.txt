@@ -1,5 +1,5 @@
-Date: 2026-12-16 08-49-05 UTC
-Total active proxies: 521
+Date: 2026-12-16 21-23-08 UTC
+Total active proxies: 526
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -46,6 +46,7 @@ Total active proxies: 521
  🇧🇷    Brazil          Sao Paulo           10.124.2.32   169.150.198.79   2a02:6ea0:d00e:2::a02f     10     3540      ❌     DataPacket     ✔️      br-sao-wg-202 
  🇧🇷    Brazil          Sao Paulo           10.124.1.212  147.90.89.3      2a09:9b82::1:f001          10     3466      ❌     Eisenia        ✔️      br-sao-wg-301 
  🇧🇷    Brazil          Sao Paulo           10.124.2.2    147.90.89.61     2a09:9b82::2:f001          10     3510      ❌     Eisenia        ✔️      br-sao-wg-302 
+ 🇧🇷    Brazil          Sao Paulo           10.124.2.52   147.90.89.177    2a09:9b82::4:f001          10     3560      ❌     Eisenia        ✔️      br-sao-wg-304 
  🇨🇦    Canada          Montreal            10.124.0.231  146.70.198.66    2a0d:5600:9:c::f001        10     3231      ❌     M247           ✔️      ca-mtr-wg-001 
  🇨🇦    Canada          Montreal            10.124.0.232  146.70.198.130   2a0d:5600:9:d::f001        10     3232      ❌     M247           ✔️      ca-mtr-wg-002 
  🇨🇦    Canada          Montreal            10.124.0.233  146.70.198.194   2a0d:5600:9:e::a02f        10     3233      ❌     M247           ✔️      ca-mtr-wg-003 
@@ -329,6 +330,8 @@ Total active proxies: 521
  🇺🇸    USA             Atlanta, GA         10.124.1.135  23.234.110.127   2607:9000:c00:36::f001     10     3389      ❌     Tzulo          ✔️      us-atl-wg-406 
  🇺🇸    USA             Atlanta, GA         10.124.1.136  23.234.111.3     2607:9000:c00:37::f001     10     3390      ❌     Tzulo          ✔️      us-atl-wg-407 
  🇺🇸    USA             Atlanta, GA         10.124.1.137  23.234.111.127   2607:9000:c00:38::f001     10     3391      ❌     Tzulo          ✔️      us-atl-wg-408 
+ 🇺🇸    USA             Boston, MA          10.124.0.85   173.209.5.3      2a12:606::1:f001           10     3085      ❌     Eisenia        ✔️      us-bos-wg-001 
+ 🇺🇸    USA             Boston, MA          10.124.0.126  173.209.5.126    2a12:606::2:f001           10     3126      ❌     Eisenia        ✔️      us-bos-wg-002 
  🇺🇸    USA             Boston, MA          10.124.0.127  149.40.50.98     2a02:6ea0:f901::a01f       10     3127      ❌     DataPacket     ✔️      us-bos-wg-101 
  🇺🇸    USA             Boston, MA          10.124.0.197  149.40.50.112    2a02:6ea0:f901:1::a02f     10     3197      ❌     DataPacket     ✔️      us-bos-wg-102 
  🇺🇸    USA             Chicago, IL         10.124.0.80   135.136.54.2     2a0d:5600:144:30::f001     20     3080      ❌     M247           ✔️      us-chi-wg-101 
@@ -518,6 +521,8 @@ Total active proxies: 521
  🇺🇸    USA             Salt Lake City, UT  10.124.1.145  23.234.115.127   2607:9000:d00:9::f001      10     3399      ❌     Tzulo          ✔️      us-slc-wg-308 
  🇺🇸    USA             McAllen, TX         10.124.0.250  79.127.222.194   2a02:6ea0:fe00:1::f001     10     3250      ❌     DataPacket     ✔️      us-txc-wg-001 
  🇺🇸    USA             McAllen, TX         10.124.0.251  79.127.222.207   2a02:6ea0:fe00:2::f001     10     3251      ❌     DataPacket     ✔️      us-txc-wg-002 
+ 🇺🇸    USA             Secaucus, NJ        10.124.0.29   136.176.184.3    2a12:603::1:f001           10     3029      ❌     Eisenia        ✔️      us-uyk-wg-201 
+ 🇺🇸    USA             Secaucus, NJ        10.124.0.169  136.176.184.126  2a12:603::2:f001           10     3169      ❌     Eisenia        ✔️      us-uyk-wg-202 
  🇺🇸    USA             Washington DC       10.124.1.108  185.213.193.3    2604:980:1002:11::f001     10     3362      ❌     Zenlayer       ✔️      us-was-wg-001 
  🇺🇸    USA             Washington DC       10.124.1.109  185.213.193.127  2604:980:1002:11::f101     10     3363      ❌     Zenlayer       ✔️      us-was-wg-002 
  🇿🇦    South Africa    Johannesburg        10.124.2.59   154.47.30.130    2a02:6ea0:f206::f001       10     3567      ❌     DataPacket     ✔️      za-jnb-wg-001 
