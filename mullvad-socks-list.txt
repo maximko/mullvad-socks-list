@@ -1,5 +1,5 @@
-Date: 2026-12-17 06-35-40 UTC
-Total active proxies: 518
+Date: 2026-12-17 13-45-47 UTC
+Total active proxies: 522
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -249,6 +249,10 @@ Total active proxies: 518
  🇳🇴    Norway          Oslo                10.124.0.67   141.98.253.5     2a03:1b20:c:f011:1::f001   10     3067      ✔️     31173          ✔️      no-osl-wg-101 
  🇳🇴    Norway          Oslo                10.124.0.103  141.98.253.85    2a03:1b20:c:f011:2::f001   10     3103      ✔️     31173          ✔️      no-osl-wg-102 
  🇳🇴    Norway          Oslo                10.124.0.104  141.98.253.165   2a03:1b20:c:f011:3::f001   10     3104      ✔️     31173          ✔️      no-osl-wg-103 
+ 🇳🇴    Norway          Stavanger           10.124.2.38   194.127.199.2    2a02:20c8:4120::a01f       10     3546      ✔️     Blix           ✔️      no-svg-wg-001 
+ 🇳🇴    Norway          Stavanger           10.124.2.39   194.127.199.31   2a02:20c8:4120::a02f       10     3547      ✔️     Blix           ✔️      no-svg-wg-002 
+ 🇳🇴    Norway          Stavanger           10.124.2.40   194.127.199.62   2a02:20c8:4120::a03f       10     3548      ✔️     Blix           ✔️      no-svg-wg-003 
+ 🇳🇴    Norway          Stavanger           10.124.2.41   194.127.199.93   2a02:20c8:4120::a04f       10     3549      ✔️     Blix           ✔️      no-svg-wg-004 
  🇳🇿    New Zealand     Auckland            10.124.0.218  103.75.11.50     2404:f780:5:deb::f001      10     3218      ❌     hostuniversal  ✔️      nz-akl-wg-301 
  🇳🇿    New Zealand     Auckland            10.124.0.219  103.75.11.66     2404:f780:5:dec::c02f      10     3219      ❌     hostuniversal  ✔️      nz-akl-wg-302 
  🇳🇿    New Zealand     Auckland            10.124.0.5    103.75.11.98     2404:f780:5:def::f201      10     3005      ❌     hostuniversal  ✔️      nz-akl-wg-303 
