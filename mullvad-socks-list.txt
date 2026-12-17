@@ -1,5 +1,5 @@
-Date: 2026-12-16 21-23-08 UTC
-Total active proxies: 526
+Date: 2026-12-17 06-35-40 UTC
+Total active proxies: 518
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -386,14 +386,6 @@ Total active proxies: 526
  🇺🇸    USA             Houston, TX         10.124.1.193  37.19.221.143    2a02:6ea0:e001:1::f001     10     3447      ❌     DataPacket     ✔️      us-hou-wg-002 
  🇺🇸    USA             Houston, TX         10.124.1.194  37.19.221.156    2a02:6ea0:e001:2::b55f     10     3448      ❌     DataPacket     ✔️      us-hou-wg-003 
  🇺🇸    USA             Houston, TX         10.124.1.195  37.19.221.169    2a02:6ea0:e001:3::b56f     10     3449      ❌     DataPacket     ✔️      us-hou-wg-004 
- 🇺🇸    USA             Los Angeles, CA     10.124.1.243  23.234.72.2      2607:9000:300:31::f001     20     3497      ❌     Tzulo          ✔️      us-lax-wg-001 
- 🇺🇸    USA             Los Angeles, CA     10.124.2.108  23.234.72.127    2607:9000:300:32::f001     20     3616      ❌     Tzulo          ✔️      us-lax-wg-002 
- 🇺🇸    USA             Los Angeles, CA     10.124.2.109  23.234.73.2      2607:9000:300:33::f001     20     3617      ❌     Tzulo          ✔️      us-lax-wg-003 
- 🇺🇸    USA             Los Angeles, CA     10.124.2.110  23.234.73.127    2607:9000:300:34::f001     20     3618      ❌     Tzulo          ✔️      us-lax-wg-004 
- 🇺🇸    USA             Los Angeles, CA     10.124.2.111  23.234.74.2      2607:9000:300:35::f001     20     3619      ❌     Tzulo          ✔️      us-lax-wg-005 
- 🇺🇸    USA             Los Angeles, CA     10.124.2.112  23.234.74.127    2607:9000:300:36::f001     20     3620      ❌     Tzulo          ✔️      us-lax-wg-006 
- 🇺🇸    USA             Los Angeles, CA     10.124.2.113  23.234.75.2      2607:9000:300:37::f001     20     3621      ❌     Tzulo          ✔️      us-lax-wg-007 
- 🇺🇸    USA             Los Angeles, CA     10.124.2.114  23.234.75.127    2607:9000:300:38::f001     20     3622      ❌     Tzulo          ✔️      us-lax-wg-008 
  🇺🇸    USA             Los Angeles, CA     10.124.2.29   169.150.203.15   2a02:6ea0:c859:2::a02f     10     3537      ❌     DataPacket     ✔️      us-lax-wg-202 
  🇺🇸    USA             Los Angeles, CA     10.124.2.30   169.150.203.28   2a02:6ea0:c859:3::a03f     10     3538      ❌     DataPacket     ✔️      us-lax-wg-203 
  🇺🇸    USA             Los Angeles, CA     10.124.0.101  146.70.173.2     2a0d:5600:8:4::f001        20     3101      ❌     M247           ✔️      us-lax-wg-401 
