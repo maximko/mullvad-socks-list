@@ -1,5 +1,5 @@
-Date: 2026-12-28 22-58-23 UTC
-Total active proxies: 529
+Date: 2026-12-29 07-39-57 UTC
+Total active proxies: 524
  flag  country         city                socks5        ipv4             ipv6                       speed  multihop  owned  provider       stboot  hostname      
  🇦🇱    Albania         Tirana              10.124.1.240  45.142.26.2      2a04:27c0:0:e::f001        10     3494      ❌     iRegister      ✔️      al-tia-wg-001 
  🇦🇱    Albania         Tirana              10.124.0.93   62.101.165.2     2a04:27c0:0:f::f001        10     3093      ❌     iRegister      ✔️      al-tia-wg-002 
@@ -438,11 +438,6 @@ Total active proxies: 529
  🇺🇸    USA             New York, NY        10.124.1.190  143.244.47.65    2a02:6ea0:c43f::f001       10     3444      ❌     DataPacket     ✔️      us-nyc-wg-301 
  🇺🇸    USA             New York, NY        10.124.1.191  143.244.47.78    2a02:6ea0:c43f:1::f001     10     3445      ❌     DataPacket     ✔️      us-nyc-wg-302 
  🇺🇸    USA             New York, NY        10.124.1.192  143.244.47.91    2a02:6ea0:c43f:2::b52f     10     3446      ❌     DataPacket     ✔️      us-nyc-wg-303 
- 🇺🇸    USA             New York, NY        10.124.0.72   146.70.165.2     2a0d:5600:24:2b6::f001     10     3072      ❌     M247           ✔️      us-nyc-wg-501 
- 🇺🇸    USA             New York, NY        10.124.0.75   146.70.165.130   2a0d:5600:24:2b8::f001     10     3075      ❌     M247           ✔️      us-nyc-wg-502 
- 🇺🇸    USA             New York, NY        10.124.0.87   146.70.166.130   2a0d:5600:24:2c2::f001     10     3087      ❌     M247           ✔️      us-nyc-wg-504 
- 🇺🇸    USA             New York, NY        10.124.0.90   146.70.166.194   2a0d:5600:24:2c3::f001     10     3090      ❌     M247           ✔️      us-nyc-wg-505 
- 🇺🇸    USA             New York, NY        10.124.0.213  146.70.165.66    2a0d:5600:24:2b7::f001     10     3213      ❌     M247           ✔️      us-nyc-wg-506 
  🇺🇸    USA             New York, NY        10.124.0.187  146.70.168.130   2a0d:5600:24:1378::f001    10     3187      ❌     M247           ✔️      us-nyc-wg-602 
  🇺🇸    USA             New York, NY        10.124.1.45   146.70.168.66    2a0d:5600:24:1377::f001    10     3299      ❌     M247           ✔️      us-nyc-wg-603 
  🇺🇸    USA             New York, NY        10.124.1.46   146.70.171.66    2a0d:5600:24:1372::f001    10     3300      ❌     M247           ✔️      us-nyc-wg-604 
